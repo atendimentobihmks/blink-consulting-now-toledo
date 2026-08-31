@@ -8,6 +8,7 @@ Multilink de alta conversão para a unidade **Toledo (PR)** da **Consulting Now*
 * **Cidade / Estado:** Toledo / PR
 * **Sócio-Diretor / Responsável:** Ivan (Ivan Goettems)
 * **WhatsApp Oficial:** [(45) 99972-8678](https://wa.me/5545999728678)
+* **LinkedIn:** [Ivan Goettems](https://www.linkedin.com/in/ivangoettems/)
 * **Endereço da Unidade:** Rua Guarani, 2106 — Sala 02
 * **Site Oficial:** [https://www.consultingnow.com.br/](https://www.consultingnow.com.br/)
 * **Landing Page:** [https://lpconsultingnow.vercel.app/](https://lpconsultingnow.vercel.app/)
